@@ -1,0 +1,4 @@
+pyserial
+bleak
+pandas
+matplotlib
